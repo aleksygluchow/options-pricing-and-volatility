@@ -2,7 +2,7 @@
 
 A compact quantitative finance project for analyzing option prices, implied volatility, volatility skew and option Greeks using real market data.
 
-The project combines the **Black–Scholes model**, numerical implied-volatility solving and live option-chain data from Yahoo Finance to create a practical, data-driven view of the options market.
+The project combines the Black–Scholes model, numerical implied-volatility solving and live option-chain data from Yahoo Finance to create a practical view of the options market.
 
 ---
 
